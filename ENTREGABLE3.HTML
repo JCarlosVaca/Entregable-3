@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="entrega3.css">
+</head>
+ 
+<body>
+    <header>
+        <h1>INFORMACIÓN PERSONAL</h1>
+    </header>
+ 
+    <div class="container">
+        <img src="perfil.jpg" alt="">
+        <Fieldset>
+            <legend>
+                <h2>Perfil Profesional</h2>
+            </legend>
+            <p>Hola, soy Jose Carlos , estudiante de Ingenieria de Software. Me apasiona el tema de la programcion y sus distintas ramas.</p>
+        </Fieldset>
+    </div>
+    <div class="container2">
+        <strong>HOBBIES</strong>
+        <ul>
+           <li>Jugar video juegos</li>
+           <li>Programar</li>
+           <li>Jugar fútbol</li>
+        </ul>
+        <strong>TAREAS PRIORIZADAS</strong>
+        <ol>
+           <li>Terminar los entregables</li>
+           <li>Terminar Actividades de la ing de software</li>
+           <li>terminar el Desarrollo basico </li>
+        </ol>
+    </div>
+    <table border="1" cellspacing="0" cellpadding="5">
+        <thead>
+            <tr>
+                <th>Días de la Semana</th>
+                <th>Actividades</th>
+                <th>Horas</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Lunes</td>
+                <td>Clase de mineria de datos</td>
+                <td>8:00 AM - 10:00 AM</td>
+            </tr>
+            <tr>
+                <td>Martes</td>
+                <td>Clases de desarrolo de software</td>
+                <td>6:00 PM - 8:00 PM</td>
+            </tr>
+            <tr>
+                <td>Miércoles</td>
+                <td>Terminar los entregables</td>
+                <td>1:00 PM - 3:00 PM</td>
+            </tr>
+            <tr>
+                <td>Jueves</td>
+                <td>Clase de arquitectura TI</td>
+                <td>4:00 PM - 6:00 PM</td>
+            </tr>
+            <tr>
+                <td>Viernes</td>
+                <td>Verificar proyectos y Actividades si esta todas terminadas</td>
+                <td>8:00 PM - 9:00 PM</td>
+        
+            </tr>
+    </table>
+    <form action="">
+        <fieldset>
+            <legend>Formulario de Contacto</legend>
+            <label for="name">Nombre Completo</label>
+            <input type="text" id="name" name="name">
+            <br>
+            <label for="mail">Correo Electrónico</label>
+            <input type="email" id="mail" name="mail">
+            <br>
+            <label for="contacto">Motivo de Contacto</label>
+            <input type="text" id="contacto" name="contacto">
+            <br>
+            <button onclick="validar()">Enviar</button>
+        </fieldset>
+ 
+    </form>
+    <footer>
+        <a href="https://www.instagram.com" target="_blank">instagram</a>
+        <a href="https://github.com/" target="_blank">github</a>
+    </footer>
+    <script src="acciones.js"></script>
+</body>
+ 
+</html>
